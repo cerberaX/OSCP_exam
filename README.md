@@ -6,4 +6,4 @@
 
 [Machine-3 (Jalolov Javohir)](OSCP%20Exam/Machine-3%20(Jalolov%20Javohir)%202b75572c7c93805e9f0be7465c374f3f.md)
 
-[Active Directory (Jalolov Javohir)](OSCP%20Exam/Active%20Directory%20(Jalolov%20Javohir)%202b75572c7c938059aebce6585742611c.md)# OSCP_exam
+[Active Directory (Jalolov Javohir)](OSCP%20Exam/Active%20Directory%20(Jalolov%20Javohir)%202b75572c7c938059aebce6585742611c.md)
